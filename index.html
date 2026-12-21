@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Faça uma cotação de planos de saúde e odontológicos com Maria José. Atendimento no DF e Entorno." />
+  <title>Planos de Saúde | Maria José</title>
+  <style>
+    :root {
+      --bg-dark: #220833;
+      --bg-mid: #4a126b;
+      --accent: #a82682;
+      --accent-light: #e056b8;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1da851;
+      --text: #ffffff;
+      --muted: #e6d5f0;
+      --card-bg: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, var(--accent) 0%, var(--bg-mid) 45%, var(--bg-dark) 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      background: rgba(24, 6, 38, 0.78);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--accent), var(--accent-light));
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      color: var(--accent-light);
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    .desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-top: 12px;
+    }
+
+    .quick-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px 18px;
+      background: linear-gradient(135deg, var(--whatsapp), var(--whatsapp-dark));
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.02rem;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.28);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .quick-cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-top: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .card p.hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+      margin-top: 12px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(15, 4, 24, 0.65);
+      color: #fff;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--accent-light);
+    }
+
+    .btn-submit {
+      width: 100%;
+      margin-top: 18px;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-light));
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .contacts {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .contacts a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Atendimento Rápido • DF e Entorno</span>
+    <h1>MARIA JOSÉ</h1>
+    <p class="subtitle">Consultora de Planos de Saúde</p>
+    <p class="desc">
+      Trabalho com todos os planos de saúde e odontológicos para <strong>pessoas físicas e jurídicas</strong>.
+      Faça sua cotação sem compromisso!
+    </p>
+
+    <a
+      class="quick-cta"
+      href="https://wa.me/5561995997137?text=Ol%C3%A1%20Maria%20Jos%C3%A9!%20Vi%20seu%20contato%20e%20gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o%20de%20plano."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      💬 Falar agora no WhatsApp: (61) 99599-7137
+    </a>
+
+    <section class="card">
+      <h2>Cotação Automática</h2>
+      <p class="hint">Preencha abaixo e envie direto no WhatsApp com seus dados:</p>
+
+      <form id="quoteForm">
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" placeholder="Ex: João Silva" required />
+
+        <label for="tipo">Tipo de plano</label>
+        <select id="tipo">
+          <option value="Plano de Saúde">Plano de Saúde</option>
+          <option value="Plano Odontológico">Plano Odontológico</option>
+          <option value="Saúde + Odontológico">Saúde + Odontológico</option>
+        </select>
+
+        <label for="modalidade">Modalidade</label>
+        <select id="modalidade">
+          <option value="Pessoa Física (Individual / Familiar)">Pessoa Física (Individual / Familiar)</option>
+          <option value="Pessoa Jurídica (CNPJ / MEI / Empresa)">Pessoa Jurídica (CNPJ / MEI / Empresa)</option>
+        </select>
+
+        <label for="idades">Idades ou quantidade de pessoas</label>
+        <input type="text" id="idades" placeholder="Ex: 2 adultos (32 e 35 anos)" required />
+
+        <button type="submit" class="btn-submit">
+          Enviar Cotação no WhatsApp →
+        </button>
+      </form>
+    </section>
+
+    <footer class="contacts">
+      <div>📞 WhatsApp / Telefone: <a href="tel:+5561995997137">(61) 99599-7137</a></div>
+      <div>✉️ E-mail: <a href="mailto:mariamili@bol.com.br">mariamili@bol.com.br</a></div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const tipo = document.getElementById('tipo').value;
+      const modalidade = document.getElementById('modalidade').value;
+      const idades = document.getElementById('idades').value.trim();
+
+      const mensagem =
+        `Olá Maria José! Gostaria de solicitar uma cotação:\n\n` +
+        `• *Nome:* ${nome}\n` +
+        `• *Interesse:* ${tipo}\n` +
+        `• *Modalidade:* ${modalidade}\n` +
+        `• *Idades / Vidas:* ${idades}`;
+
+      const url = `https://wa.me/5561995997137?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
